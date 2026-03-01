@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bj1kdj4v58ovh"
+path="res://.godot/imported/The Moonlit Tower.mp3-f9180dcc88427a375723696632b5382a.mp3str"
+
+[deps]
+
+source_file="res://Assets/decor/small_table/The Moonlit Tower.mp3"
+dest_files=["res://.godot/imported/The Moonlit Tower.mp3-f9180dcc88427a375723696632b5382a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,18 @@
+D:\Users\User\Documents\Catle_Architecture\.godot\mono\temp\bin\Debug\Castle Architecture.deps.json
+D:\Users\User\Documents\Catle_Architecture\.godot\mono\temp\bin\Debug\Castle Architecture.runtimeconfig.json
+D:\Users\User\Documents\Catle_Architecture\.godot\mono\temp\bin\Debug\Castle Architecture.dll
+D:\Users\User\Documents\Catle_Architecture\.godot\mono\temp\bin\Debug\Castle Architecture.pdb
+D:\Users\User\Documents\Catle_Architecture\.godot\mono\temp\bin\Debug\GodotSharp.dll
+D:\Users\User\Documents\Catle_Architecture\.godot\mono\temp\bin\Debug\GodotSharpEditor.dll
+D:\Users\User\Documents\Catle_Architecture\.godot\mono\temp\obj\Debug\Castle Architecture.csproj.AssemblyReference.cache
+D:\Users\User\Documents\Catle_Architecture\.godot\mono\temp\obj\Debug\Castle Architecture.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\User\Documents\Catle_Architecture\.godot\mono\temp\obj\Debug\Castle Architecture.AssemblyInfoInputs.cache
+D:\Users\User\Documents\Catle_Architecture\.godot\mono\temp\obj\Debug\Castle Architecture.AssemblyInfo.cs
+D:\Users\User\Documents\Catle_Architecture\.godot\mono\temp\obj\Debug\Castle Architecture.csproj.CoreCompileInputs.cache
+D:\Users\User\Documents\Catle_Architecture\.godot\mono\temp\obj\Debug\Castle Architecture.sourcelink.json
+D:\Users\User\Documents\Catle_Architecture\.godot\mono\temp\obj\Debug\Castle A.5882EA5A.Up2Date
+D:\Users\User\Documents\Catle_Architecture\.godot\mono\temp\obj\Debug\Castle Architecture.dll
+D:\Users\User\Documents\Catle_Architecture\.godot\mono\temp\obj\Debug\refint\Castle Architecture.dll
+D:\Users\User\Documents\Catle_Architecture\.godot\mono\temp\obj\Debug\Castle Architecture.pdb
+D:\Users\User\Documents\Catle_Architecture\.godot\mono\temp\obj\Debug\Castle Architecture.genruntimeconfig.cache
+D:\Users\User\Documents\Catle_Architecture\.godot\mono\temp\obj\Debug\ref\Castle Architecture.dll

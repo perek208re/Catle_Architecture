@@ -1,0 +1,399 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Users\\User\\Documents\\Catle_Architecture\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\scripts\\editor\\ibrush.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:scripts\\editor\\ibrush.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\scripts\\editor\\roombrush\\moduls\\tilepainter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:scripts\\editor\\roombrush\\moduls\\tilepainter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\scripts\\editor\\roombrush\\moduls\\roommanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:scripts\\editor\\roombrush\\moduls\\roommanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\scripts\\editor\\roombrush\\moduls\\objectmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:scripts\\editor\\roombrush\\moduls\\objectmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\scripts\\data\\roomdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:scripts\\data\\roomdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\scripts\\resources\\objectpalette.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:scripts\\resources\\objectpalette.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\.editorconfig||{68B46364-D378-42F2-9E72-37D86C5F4468}",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:.editorconfig||{68B46364-D378-42F2-9E72-37D86C5F4468}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\scripts\\data\\objectdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:scripts\\data\\objectdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\scripts\\editor\\roombrush\\roombrush.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:scripts\\editor\\roombrush\\roombrush.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\scripts\\editor\\editormanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:scripts\\editor\\editormanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\scripts\\editor\\modes\\placemode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:scripts\\editor\\modes\\placemode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\scripts\\editor\\roombrush\\moduls\\previewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:scripts\\editor\\roombrush\\moduls\\previewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\scripts\\utils\\tilemaptools.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:scripts\\utils\\tilemaptools.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\scripts\\editor\\modes\\drawmode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:scripts\\editor\\modes\\drawmode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\scripts\\editor\\modes\\erasemode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:scripts\\editor\\modes\\erasemode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\scripts\\editor\\editormode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:scripts\\editor\\editormode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\scripts\\resources\\objecttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:scripts\\resources\\objecttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\castle architecture.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:castle architecture.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\scripts\\ui\\paletteui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:scripts\\ui\\paletteui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\scripts\\utils\\overlaygrid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:scripts\\utils\\overlaygrid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\scripts\\utils\\gridutilscs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:scripts\\utils\\gridutilscs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|d:\\users\\user\\documents\\catle_architecture\\scripts\\utils\\camera2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7922D1A-04C8-4B47-8813-67A7E3458D5F}|Castle Architecture.csproj|solutionrelative:scripts\\utils\\camera2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": ".editorconfig",
+              "DocumentMoniker": "D:\\Users\\User\\Documents\\Catle_Architecture\\.editorconfig",
+              "RelativeDocumentMoniker": ".editorconfig",
+              "ToolTip": "D:\\Users\\User\\Documents\\Catle_Architecture\\.editorconfig",
+              "RelativeToolTip": ".editorconfig",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-18T11:08:01.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IBrush.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\editor\\IBrush.cs",
+              "RelativeDocumentMoniker": "Scripts\\editor\\IBrush.cs",
+              "ToolTip": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\editor\\IBrush.cs",
+              "RelativeToolTip": "Scripts\\editor\\IBrush.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T06:41:19.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EditorManager.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\editor\\EditorManager.cs",
+              "RelativeDocumentMoniker": "Scripts\\editor\\EditorManager.cs",
+              "ToolTip": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\editor\\EditorManager.cs",
+              "RelativeToolTip": "Scripts\\editor\\EditorManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T11:29:47.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TilePainter.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\editor\\RoomBrush\\moduls\\TilePainter.cs",
+              "RelativeDocumentMoniker": "Scripts\\editor\\RoomBrush\\moduls\\TilePainter.cs",
+              "ToolTip": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\editor\\RoomBrush\\moduls\\TilePainter.cs",
+              "RelativeToolTip": "Scripts\\editor\\RoomBrush\\moduls\\TilePainter.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAcwDYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T06:30:38.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RoomBrush.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\editor\\RoomBrush\\RoomBrush.cs",
+              "RelativeDocumentMoniker": "Scripts\\editor\\RoomBrush\\RoomBrush.cs",
+              "ToolTip": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\editor\\RoomBrush\\RoomBrush.cs",
+              "RelativeToolTip": "Scripts\\editor\\RoomBrush\\RoomBrush.cs",
+              "ViewState": "AgIAAPgAAAAAAAAAAAAQwE0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T22:50:49.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ObjectData.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\data\\ObjectData.cs",
+              "RelativeDocumentMoniker": "Scripts\\data\\ObjectData.cs",
+              "ToolTip": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\data\\ObjectData.cs",
+              "RelativeToolTip": "Scripts\\data\\ObjectData.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAQwI4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:09:44.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RoomData.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\data\\RoomData.cs",
+              "RelativeDocumentMoniker": "Scripts\\data\\RoomData.cs",
+              "ToolTip": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\data\\RoomData.cs",
+              "RelativeToolTip": "Scripts\\data\\RoomData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T22:50:38.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PreviewController.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\editor\\RoomBrush\\moduls\\PreviewController.cs",
+              "RelativeDocumentMoniker": "Scripts\\editor\\RoomBrush\\moduls\\PreviewController.cs",
+              "ToolTip": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\editor\\RoomBrush\\moduls\\PreviewController.cs",
+              "RelativeToolTip": "Scripts\\editor\\RoomBrush\\moduls\\PreviewController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T06:30:54.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ObjectManager.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\editor\\RoomBrush\\moduls\\ObjectManager.cs",
+              "RelativeDocumentMoniker": "Scripts\\editor\\RoomBrush\\moduls\\ObjectManager.cs",
+              "ToolTip": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\editor\\RoomBrush\\moduls\\ObjectManager.cs",
+              "RelativeToolTip": "Scripts\\editor\\RoomBrush\\moduls\\ObjectManager.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAA5wIkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T06:31:07.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ObjectPalette.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\resources\\ObjectPalette.cs",
+              "RelativeDocumentMoniker": "Scripts\\resources\\ObjectPalette.cs",
+              "ToolTip": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\resources\\ObjectPalette.cs",
+              "RelativeToolTip": "Scripts\\resources\\ObjectPalette.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T09:22:28.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TileMapTools.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\utils\\TileMapTools.cs",
+              "RelativeDocumentMoniker": "Scripts\\utils\\TileMapTools.cs",
+              "ToolTip": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\utils\\TileMapTools.cs",
+              "RelativeToolTip": "Scripts\\utils\\TileMapTools.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAmwJEAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:43:48.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RoomManager.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\editor\\RoomBrush\\moduls\\RoomManager.cs",
+              "RelativeDocumentMoniker": "Scripts\\editor\\RoomBrush\\moduls\\RoomManager.cs",
+              "ToolTip": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\editor\\RoomBrush\\moduls\\RoomManager.cs",
+              "RelativeToolTip": "Scripts\\editor\\RoomBrush\\moduls\\RoomManager.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAmwCAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T06:31:29.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClassDiagram1.cd",
+              "DocumentMoniker": "D:\\Users\\User\\Documents\\Catle_Architecture\\ClassDiagram1.cd",
+              "RelativeDocumentMoniker": "ClassDiagram1.cd",
+              "ToolTip": "D:\\Users\\User\\Documents\\Catle_Architecture\\ClassDiagram1.cd",
+              "RelativeToolTip": "ClassDiagram1.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2025-11-18T11:08:02.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PlaceMode.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\editor\\modes\\PlaceMode.cs",
+              "RelativeDocumentMoniker": "Scripts\\editor\\modes\\PlaceMode.cs",
+              "ToolTip": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\editor\\modes\\PlaceMode.cs",
+              "RelativeToolTip": "Scripts\\editor\\modes\\PlaceMode.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T11:36:53.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DrawMode.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\editor\\modes\\DrawMode.cs",
+              "RelativeDocumentMoniker": "Scripts\\editor\\modes\\DrawMode.cs",
+              "ToolTip": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\editor\\modes\\DrawMode.cs",
+              "RelativeToolTip": "Scripts\\editor\\modes\\DrawMode.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAuwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T17:21:01.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EditorMode.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\editor\\EditorMode.cs",
+              "RelativeDocumentMoniker": "Scripts\\editor\\EditorMode.cs",
+              "ToolTip": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\editor\\EditorMode.cs",
+              "RelativeToolTip": "Scripts\\editor\\EditorMode.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAowCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:43:11.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EraseMode.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\editor\\modes\\EraseMode.cs",
+              "RelativeDocumentMoniker": "Scripts\\editor\\modes\\EraseMode.cs",
+              "ToolTip": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\editor\\modes\\EraseMode.cs",
+              "RelativeToolTip": "Scripts\\editor\\modes\\EraseMode.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAuwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T11:36:52.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ObjectType.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\resources\\ObjectType.cs",
+              "RelativeDocumentMoniker": "Scripts\\resources\\ObjectType.cs",
+              "ToolTip": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\resources\\ObjectType.cs",
+              "RelativeToolTip": "Scripts\\resources\\ObjectType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T18:54:18.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Castle Architecture.csproj",
+              "DocumentMoniker": "D:\\Users\\User\\DOCUMENTS\\CATLE_ARCHITECTURE\\Castle Architecture.csproj",
+              "RelativeDocumentMoniker": "Castle Architecture.csproj",
+              "ToolTip": "D:\\Users\\User\\DOCUMENTS\\CATLE_ARCHITECTURE\\Castle Architecture.csproj",
+              "RelativeToolTip": "Castle Architecture.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-17T12:00:39.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OverlayGrid.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\utils\\OverlayGrid.cs",
+              "RelativeDocumentMoniker": "Scripts\\utils\\OverlayGrid.cs",
+              "ToolTip": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\utils\\OverlayGrid.cs",
+              "RelativeToolTip": "Scripts\\utils\\OverlayGrid.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T09:17:46.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PaletteUi.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\ui\\PaletteUi.cs",
+              "RelativeDocumentMoniker": "Scripts\\ui\\PaletteUi.cs",
+              "ToolTip": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\ui\\PaletteUi.cs",
+              "RelativeToolTip": "Scripts\\ui\\PaletteUi.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAwwL4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T12:23:27.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GridUtilscs.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\utils\\GridUtilscs.cs",
+              "RelativeDocumentMoniker": "Scripts\\utils\\GridUtilscs.cs",
+              "ToolTip": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\utils\\GridUtilscs.cs",
+              "RelativeToolTip": "Scripts\\utils\\GridUtilscs.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAmwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:42:22.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Camera2d.cs",
+              "DocumentMoniker": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\utils\\Camera2d.cs",
+              "RelativeDocumentMoniker": "Scripts\\utils\\Camera2d.cs",
+              "ToolTip": "D:\\Users\\User\\Documents\\Catle_Architecture\\Scripts\\utils\\Camera2d.cs",
+              "RelativeToolTip": "Scripts\\utils\\Camera2d.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAIwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T10:43:17.621Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://xprbbfwkovxj"
+path="res://.godot/imported/Stone by Stone2.mp3-06d26ac8ccddf83d266163d163e48534.mp3str"
+
+[deps]
+
+source_file="res://Assets/music/background/Stone by Stone2.mp3"
+dest_files=["res://.godot/imported/Stone by Stone2.mp3-06d26ac8ccddf83d266163d163e48534.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

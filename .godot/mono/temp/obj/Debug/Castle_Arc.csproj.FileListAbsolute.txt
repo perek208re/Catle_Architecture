@@ -1,0 +1,17 @@
+D:\USERS\USER\DOCUMENTS\ТЕСТ\.godot\mono\temp\bin\Debug\Castle_Arc.deps.json
+D:\USERS\USER\DOCUMENTS\ТЕСТ\.godot\mono\temp\bin\Debug\Castle_Arc.runtimeconfig.json
+D:\USERS\USER\DOCUMENTS\ТЕСТ\.godot\mono\temp\bin\Debug\Castle_Arc.dll
+D:\USERS\USER\DOCUMENTS\ТЕСТ\.godot\mono\temp\bin\Debug\Castle_Arc.pdb
+D:\USERS\USER\DOCUMENTS\ТЕСТ\.godot\mono\temp\bin\Debug\GodotSharp.dll
+D:\USERS\USER\DOCUMENTS\ТЕСТ\.godot\mono\temp\bin\Debug\GodotSharpEditor.dll
+D:\USERS\USER\DOCUMENTS\ТЕСТ\.godot\mono\temp\obj\Debug\Castle_Arc.csproj.AssemblyReference.cache
+D:\USERS\USER\DOCUMENTS\ТЕСТ\.godot\mono\temp\obj\Debug\Castle_Arc.GeneratedMSBuildEditorConfig.editorconfig
+D:\USERS\USER\DOCUMENTS\ТЕСТ\.godot\mono\temp\obj\Debug\Castle_Arc.AssemblyInfoInputs.cache
+D:\USERS\USER\DOCUMENTS\ТЕСТ\.godot\mono\temp\obj\Debug\Castle_Arc.AssemblyInfo.cs
+D:\USERS\USER\DOCUMENTS\ТЕСТ\.godot\mono\temp\obj\Debug\Castle_Arc.csproj.CoreCompileInputs.cache
+D:\USERS\USER\DOCUMENTS\ТЕСТ\.godot\mono\temp\obj\Debug\Castle_Arc.csproj.Up2Date
+D:\USERS\USER\DOCUMENTS\ТЕСТ\.godot\mono\temp\obj\Debug\Castle_Arc.dll
+D:\USERS\USER\DOCUMENTS\ТЕСТ\.godot\mono\temp\obj\Debug\refint\Castle_Arc.dll
+D:\USERS\USER\DOCUMENTS\ТЕСТ\.godot\mono\temp\obj\Debug\Castle_Arc.pdb
+D:\USERS\USER\DOCUMENTS\ТЕСТ\.godot\mono\temp\obj\Debug\Castle_Arc.genruntimeconfig.cache
+D:\USERS\USER\DOCUMENTS\ТЕСТ\.godot\mono\temp\obj\Debug\ref\Castle_Arc.dll

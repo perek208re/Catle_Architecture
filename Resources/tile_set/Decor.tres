@@ -1,0 +1,97 @@
+[gd_resource type="TileSet" load_steps=15 format=3 uid="uid://2rmmqsrahkrx"]
+
+[ext_resource type="Texture2D" uid="uid://b14tqhaslgclw" path="res://Assets/decor/bench/Bench - Fabric - C1 - Tile.png" id="1_cetch"]
+[ext_resource type="Texture2D" uid="uid://b0wktacqppxgj" path="res://Assets/decor/thrones/Throne - C.png" id="1_h0jmk"]
+[ext_resource type="Texture2D" uid="uid://00hjl7lkle1p" path="res://Assets/decor/chair/Chair.png" id="3_h0jmk"]
+[ext_resource type="Texture2D" uid="uid://bbdk1xtnmhg4m" path="res://Assets/decor/large_table/large_table.png" id="3_ruvdh"]
+[ext_resource type="Texture2D" uid="uid://cijhhopc7cwx5" path="res://Assets/decor/pilar/Pilars.png" id="4_8l01q"]
+[ext_resource type="Texture2D" uid="uid://5rq2iqlh643m" path="res://Assets/decor/small_table/small_table.png" id="4_cgnq5"]
+[ext_resource type="Texture2D" uid="uid://crbyleev16xaq" path="res://Assets/decor/toilet/toilet.png" id="5_is67o"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_h0jmk"]
+resource_name = "Throne"
+texture = ExtResource("1_h0jmk")
+texture_region_size = Vector2i(150, 150)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3s2d8"]
+resource_name = "Bench"
+texture = ExtResource("1_cetch")
+margins = Vector2i(25, 25)
+separation = Vector2i(50, 0)
+texture_region_size = Vector2i(350, 150)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cgnq5"]
+resource_name = "Large Table"
+texture = ExtResource("3_ruvdh")
+texture_region_size = Vector2i(700, 250)
+1:0/0 = 0
+2:0/0 = 0
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_35pl7"]
+resource_name = "Small Table"
+texture = ExtResource("4_cgnq5")
+margins = Vector2i(35, 15)
+separation = Vector2i(65, 0)
+texture_region_size = Vector2i(335, 175)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 15)
+1:0/0 = 0
+1:0/0/texture_origin = Vector2i(0, 15)
+2:0/0 = 0
+2:0/0/texture_origin = Vector2i(0, 15)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8l01q"]
+resource_name = "Chair"
+texture = ExtResource("3_h0jmk")
+texture_region_size = Vector2i(165, 165)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_is67o"]
+resource_name = "Pilars"
+texture = ExtResource("4_8l01q")
+texture_region_size = Vector2i(200, 200)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(25, 25)
+2:0/0 = 0
+2:0/0/texture_origin = Vector2i(25, 25)
+1:0/0 = 0
+1:0/0/texture_origin = Vector2i(25, 25)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ruvdh"]
+resource_name = "Toilet"
+texture = ExtResource("5_is67o")
+texture_region_size = Vector2i(200, 100)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(25, 25)
+1:0/0 = 0
+1:0/0/texture_origin = Vector2i(25, 25)
+2:0/0 = 0
+2:0/0/texture_origin = Vector2i(25, 25)
+
+[resource]
+tile_size = Vector2i(50, 50)
+sources/0 = SubResource("TileSetAtlasSource_h0jmk")
+sources/1 = SubResource("TileSetAtlasSource_3s2d8")
+sources/2 = SubResource("TileSetAtlasSource_8l01q")
+sources/11 = SubResource("TileSetAtlasSource_cgnq5")
+sources/99 = SubResource("TileSetAtlasSource_ruvdh")
+sources/15 = SubResource("TileSetAtlasSource_35pl7")
+sources/98 = SubResource("TileSetAtlasSource_is67o")
+tile_proxies/coords_level = [[0, Vector2i(0, 0)], [8, Vector2i(0, 0)], [1, Vector2i(0, 0)], [3, Vector2i(4, 0)], [2, Vector2i(0, 0)], [5, Vector2i(0, 0)], [3, Vector2i(0, 0)], [10, Vector2i(0, 0)], [4, Vector2i(0, 0)], [7, Vector2i(0, 0)], [5, Vector2i(0, 0)], [7, Vector2i(1, 0)], [6, Vector2i(0, 0)], [7, Vector2i(2, 0)], [7, Vector2i(0, 0)], [10, Vector2i(4, 0)], [7, Vector2i(1, 0)], [8, Vector2i(6, 0)], [8, Vector2i(0, 0)], [11, Vector2i(0, 0)], [9, Vector2i(0, 0)], [11, Vector2i(1, 0)], [10, Vector2i(0, 0)], [11, Vector2i(2, 0)], [11, Vector2i(0, 0)], [14, Vector2i(0, 0)], [12, Vector2i(0, 0)], [15, Vector2i(0, 0)], [13, Vector2i(0, 0)], [15, Vector2i(1, 0)], [14, Vector2i(0, 0)], [15, Vector2i(2, 0)], [15, Vector2i(0, 0)], [16, Vector2i(6, 0)]]

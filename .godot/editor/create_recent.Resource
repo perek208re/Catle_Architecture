@@ -1,0 +1,3 @@
+ObjectType
+ObjectPalette
+Resource
