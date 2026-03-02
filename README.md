@@ -39,3 +39,10 @@ res://
 │   ├── editor/      # Logic for building tools
 │   └── utils/       # Grid and Camera extensions
 └── Resources/       # TileSets and ObjectPalettes
+```
+---
+## 📜 Attribution & Credits
+* **Core Logic**: Developed by O.O. Tkachenko.
+* **UI Framework**: Leverages **`Maaack's Menus Template`** for standardized navigation and settings.
+* **Engine**: Powered by Godot Engine (MIT License).
+* **Assets**: Some graphics and textures used in this project are created by [Forgotten Adventures](https://www.forgotten-adventures.net/).
